@@ -1,22 +1,26 @@
-> public class ToneAnalyzer
+```php
+namespace WatsonSDK\Services;
+```
 
 The IBM Watson Tone Analyzer service uses linguistic analysis to detect emotional tones, social propensities, and writing styles in written communication. Then it offers suggestions to help the writer improve their intended language tones.
 
+> public class ToneAnalyzer
+
+Used to initialize a ToneAnalyzer instance from the instance of WatsonCredential.
+
 ```php
-public function Tone(ToneAnalyzerModel $model);
+function __construct(WatsonCredential $credential);
 ```
 
 Analyze the `tone` of the given instance of `ToneAnalyzerModel`.
-```php
+>```php
 public function Tone(ToneAnalyzerModel $model);
 ```
 
-###Sample
+### Sample
 ```php
-$analyzer = new ToneAnalyzer(WatsonCredential::initWithCredentials('your username', 'your password'));
-$model = new ToneAnalyzerModel();
+$analyzer = new ToneAnalyzer(WatsonCredential::initWithCredentials('your_username', 'your_password'));
 
-$model->setText('I am so happy!');
-$model->setTones('social');
+$model = new ToneAnalyzerModel('I am so happy!');
 $result = $analyzer->Tone($model);
 ```

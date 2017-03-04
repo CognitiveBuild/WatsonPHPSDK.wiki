@@ -1,3 +1,7 @@
+```php
+namespace WatsonSDK\Services;
+```
+
 The class of parameters to be sent to ToneAnalyzer service.
 
 > class ToneAnalyzerModel extends ServiceModel

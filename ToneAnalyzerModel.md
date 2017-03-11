@@ -25,6 +25,11 @@ Tone Analyzer service URL.
 const BASE_URL = 'https://gateway.watsonplatform.net/tone-analyzer/api/v3';
 ```
 
+Current Tone Analyzer version.
+>```php
+const VERSION = '2016-05-19';
+```
+
 Get `text` that contains the content to be analyzed.
 >```php
 public function getText();

@@ -10,15 +10,20 @@ Used to initialize a ToneAnalyzerModel model from the parameters.
 >```php
 /**
  * Constructor
+ *
+ * @param $text string
+ * @param $tones string | NULL
+ * @param $sentences string | NULL
+ * @param $version string
  */
 function __construct($text = '', $tones = NULL, $sentences = NULL, $version = '2016-05-19');
 ```
-| Parameter | Description |
-| --------- |-------------|
-| text      | Text that contains the content to be analyzed. The Tone Analyzer Service supports up to 128KB of text, or about 1000 sentences. Sentences with less than three words cannot be analyzed. |
-| tones     | Filter the results by a specific tone. Valid values for tones are emotion, language, and social.      |
-| sentences | Filter your response to remove the sentence level analysis. Valid values for sentences are true and false. This parameter defaults to true when it's not set, which means that a sentence level analysis is automatically provided. Change sentences=false to filter out the sentence level analysis.       |
-| version   | The release date of the version of the API to use. Specify the date in “YYYY-MM-DD” format.      |
+| Parameter | Type | Description |
+| --------- | --------- |-------------|
+| text      | string | Text that contains the content to be analyzed. The Tone Analyzer Service supports up to 128KB of text, or about 1000 sentences. Sentences with less than three words cannot be analyzed. |
+| tones     | string | Filter the results by a specific tone. Valid values for tones are emotion, language, and social.      |
+| sentences | string | Filter your response to remove the sentence level analysis. Valid values for sentences are true and false. This parameter defaults to true when it's not set, which means that a sentence level analysis is automatically provided. Change sentences=false to filter out the sentence level analysis.       |
+| version   | string | The release date of the version of the API to use. Specify the date in “YYYY-MM-DD” format.      |
 
 Tone Analyzer service URL.
 >```php
@@ -58,14 +63,4 @@ public function getSentences();
 Set `sentences` for filtering sentence level analysis.
 >```php
 public function setSentences($val);
-```
-
-Get the current `version` used for API call.
->```php
-public function getVersion();
-```
-
-Set the current `version` used for API call.
->```php
-public function setVersion($val);
 ```

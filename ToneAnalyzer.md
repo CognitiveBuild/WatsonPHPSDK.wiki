@@ -12,7 +12,8 @@ Used to initialize a ToneAnalyzer instance from the instance of WatsonCredential
 function __construct(WatsonCredential $credential);
 ```
 
-Analyze the `tone` of the given instance of `ToneAnalyzerModel`.
+Analyzes the tone of a piece of text. The message is analyzed for several tones - social, emotional, and language. For each tone, various traits are derived. For example, conscientiousness, agreeableness, and openness.
+The parameters can be set in the given instance of `ToneAnalyzerModel`.
 >```php
 public function Tone(ToneAnalyzerModel $model);
 ```
@@ -21,6 +22,6 @@ public function Tone(ToneAnalyzerModel $model);
 ```php
 $analyzer = new ToneAnalyzer(WatsonCredential::initWithCredentials('your_username', 'your_password'));
 
-$model = new ToneAnalyzerModel('I am so happy!');
+$model = new ToneAnalyzerModel('your text to be analyzed');
 $result = $analyzer->Tone($model);
 ```

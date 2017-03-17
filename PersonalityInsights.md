@@ -21,7 +21,7 @@ Generates a personality profile for the author of the input text. The service ac
 For detailed information about calling the service and the responses it can generate, including the meaning of the numeric results, see Input: Requesting a profile and Output: Understanding a profile.
 
 The parameters can be set in the given instance of `PersonalityInsightsModel`.
->```php
+```php
     public function getProfile(PersonalityInsightsModel $model);
 ```
 
@@ -30,8 +30,5 @@ The parameters can be set in the given instance of `PersonalityInsightsModel`.
  $insights = new PersonalityInsights(WatsonCredential::initWithCredentials('your_username', 'your_password'));
  $model    = new PersonalityInsightsModel(new ContentItemModel('your content by insights'));
  $model->addContent(new ContentItemModel('your content by insights'));
-
- $analyzer = new ToneAnalyzer(WatsonCredential::initWithCredentials('your_username', 'your_password'));
-
  $result = $insights->getProfile($model);
 ```

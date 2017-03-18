@@ -22,13 +22,13 @@ For detailed information about calling the service and the responses it can gene
 
 The parameters can be set in the given instance of `PersonalityInsightsModel`.
 ```php
-    public function getProfile(PersonalityInsightsModel $model);
+public function getProfile(PersonalityInsightsModel $model);
 ```
 
 ### Sample
 ```php
- $insights = new PersonalityInsights(WatsonCredential::initWithCredentials('your_username', 'your_password'));
- $model    = new PersonalityInsightsModel(new ContentItemModel('your content by insights'));
- $model->addContent(new ContentItemModel('your content by insights'));
- $result = $insights->getProfile($model);
+$insights = new PersonalityInsights(WatsonCredential::initWithCredentials('your_username', 'your_password'));
+$model = new PersonalityInsightsModel(new ContentItemModel('your content by insights'));
+$model->addContent(new ContentItemModel('your content by insights'));
+$result = $insights->getProfile($model);
 ```

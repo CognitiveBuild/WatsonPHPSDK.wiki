@@ -13,7 +13,7 @@ function __construct(WatsonCredential $credential);
 ```
 
 Perform the `analyze` of the given instance of `NaturalLanguageUnderstandingModel`.
->```php
+```php
 public function Analyze(NaturalLanguageUnderstandingModel $model);
 ```
 

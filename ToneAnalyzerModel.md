@@ -7,7 +7,7 @@ The class of parameters to be sent to ToneAnalyzer service.
 > class ToneAnalyzerModel extends ServiceModel
 
 Used to initialize a ToneAnalyzerModel model from the parameters.
->```php
+```php
 /**
  * Constructor
  *
@@ -26,41 +26,41 @@ function __construct($text = '', $tones = NULL, $sentences = NULL, $version = '2
 | version   | string | The release date of the version of the API to use. Specify the date in “YYYY-MM-DD” format.      |
 
 Tone Analyzer service URL.
->```php
+```php
 const BASE_URL = 'https://gateway.watsonplatform.net/tone-analyzer/api/v3';
 ```
 
 Current Tone Analyzer version.
->```php
+```php
 const VERSION = '2016-05-19';
 ```
 
 Get `text` that contains the content to be analyzed.
->```php
+```php
 public function getText();
 ```
 
 Set `text` to be analyzed.
->```php
+```php
 public function setText($val);
 ```
 
 Get `tones` to be filtered.
->```php
+```php
 public function getTones();
 ```
 
 Set `tones` to filter the result.
->```php
+```php
 public function setTones($val);
 ```
 
 Get `sentences` for filtering sentence level analysis.
->```php
+```php
 public function getSentences();
 ```
 
 Set `sentences` for filtering sentence level analysis.
->```php
+```php
 public function setSentences($val);
 ```

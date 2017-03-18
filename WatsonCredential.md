@@ -1,11 +1,11 @@
 The common class for constructing parameters to be sent to Watson services.
 
->```php
+```php
 class WatsonCredential
 ```
 
 Used to initialize a WatsonCredential instance from the parameters.
-> ```php
+```php
 function __construct($username = NULL, $password = NULL);
 ```
 | Parameter | Description |
@@ -14,60 +14,59 @@ function __construct($username = NULL, $password = NULL);
 | password  | Password for basic authentication |
 
 An alternative way of initializing WatsonCredential instance.
->```php
+```php
 final public static function initWithCredentials($username, $password);
 ```
->| Parameter | Description |
+| Parameter | Description |
 | --------- |-------------|
 | username  | Username for basic authentication |
 | password  | Password for basic authentication |
 
 Use token provider to initialize a WatsonCredential instance, the token provider must implement `TokenProviderInterface` interface.
->```php
+```php
 final public static function initWithTokenProvider(TokenProviderInterface $token_provider);
 ```
->| Parameter | Description |
+| Parameter | Description |
 | --------- |-------------|
 | token_provider  | An implementation of `TokenProviderInterface` |
 
 Get username.
->```php
+```php
 public function getUsername();
 ```
 
 Set username to be authenticated with Watson services.
->```php
+```php
 public function setUsername($val);
 ```
 
 Get password.
->```php
+```php
 public function getPassword();
 ```
 
 Set password.
->```php
+```php
 public function setPassword($val);
 ```
 
 Get token provider instance.
->```php
+```php
 public function getTokenProvider();
 ```
 
 Set token provider instance.
->```php
+```php
 public function setTokenProvider(TokenProviderInterface $val);
 ```
 
-
 Get token string.
->```php
+```php
 public function getToken();
 ```
 
 Set token string.
->```php
+```php
 public function setToken($token);
 ```
 

@@ -7,7 +7,7 @@ The class for parameters to be sent to Natural Language Understanding service.
 > class NaturalLanguageUnderstandingModel extends ServiceModel
 
 Used to initialize a NaturalLanguageUnderstandingModel model from the parameters.
->```php
+```php
 /**
  * Constructor
  * 
@@ -33,17 +33,17 @@ function __construct($content, $features, $type = self::TYPE_TEXT, $language = N
 | version   | string | The release date of the version of the API to use. Specify the date in “YYYY-MM-DD” format.  |
 
 Natural Language Understanding service URL.
->```php
+```php
 const BASE_URL = 'https://gateway.watsonplatform.net/natural-language-understanding/api/v1';
 ```
 
 Current Natural Language Understanding version.
->```php
+```php
 const VERSION = '2017-02-27';
 ```
 
 Supported features
->```php
+```php
 const FEATURE_CONCEPTS = 'concepts';
 const FEATURE_CAEGORIES = 'categories';
 const FEATURE_EMOTION = 'emotion';
@@ -56,61 +56,61 @@ const FEATURE_SENTIMENT = 'sentiment';
 ```
 
 Get type of the content to be analyzed.
->```php
+```php
 public function getContents();
 ```
 
 Set type of the content to be analyzed.
->```php
+```php
 public function setContents($key, $val);
 ```
 
 Get features.
->```php
+```php
 public function getFeatures();
 ```
 
 Set features.
->```php
+```php
 public function setFeatures($val);
 ```
 
 Get ISO 639-1 code indicating the language to use for the analysis.
->```php
+```php
 public function getLanguage();
 ```
 
 Set ISO 639-1 code to indicate the language to use for the analysis.
->```php
+```php
 public function setLanguage($val);
 ```
 
 Check if the text clearning is enabled.
->```php
+```php
 public function getClean();
 ```
 
 Set text cleaning.
->```php
+```php
 public function setClean($val);
 ```
 
 Check whether to use raw HTML content if text cleaning fails.
->```php
+```php
 public function getFallbackToRaw();
 ```
 
 Set the flag using raw HTML content if text cleaning fails.
->```php
+```php
 public function setFallbackToRaw($val);
 ```
 
 Check if it is hiding the analyzed text in the response.
->```php
+```php
 public function getReturnAnalyzedText();
 ```
 
 Set flag for hiding the analyzed text in the response.
->```php
+```php
 public function setReturnAnalyzedText($val);
 ```

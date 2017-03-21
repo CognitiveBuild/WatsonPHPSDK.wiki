@@ -12,6 +12,23 @@ Used to initialize a NaturalLanguageClassifier instance from the instance of Wat
 function __construct(WatsonCredential $credential);
 ```
 
+Natural Language Classifier service URL.
+```php
+const BASE_URL = 'https://gateway.watsonplatform.net/natural-language-classifier/api/v1';
+```
+
+Supported language in the field of `training_metadata`.
+```php
+const LANGUAGE_EN = 'en';
+const LANGUAGE_AR = 'ar';
+const LANGUAGE_FR = 'fr';
+const LANGUAGE_DE = 'de';
+const LANGUAGE_IT = 'it';
+const LANGUAGE_JA = 'ja';
+const LANGUAGE_PT = 'pt';
+const LANGUAGE_ES = 'es';
+```
+
 Perform the `classify` of the given variables of text and classifier ID.
 ```php
 public function classify($text, $classifier_id);

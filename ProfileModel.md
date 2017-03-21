@@ -1,17 +1,17 @@
 ```php
-namespace WatsonSDK\Services;
+namespace WatsonSDK\Services\PersonalityInsights;
 ```
 
 The class of parameters to be sent to PersonalityInsights service.
 
-> class PersonalityInsightsModel extends ServiceModel
+> class ProfileModel extends ServiceModel
 
-Used to initialize a PersonalityInsightsModel model from the parameters.
+Used to initialize a ProfileModel model from the parameters.
 ```php
  /**
      * Constructor
      *
-     * @param $val ContentItemModel
+     * @param $val string | ContentItemModel
      * @param $raw_scores boolean | NULL
      * @param $consumption_preferences boolean | NULL
      * @param $csv_headers boolean | NULL
@@ -20,11 +20,11 @@ Used to initialize a PersonalityInsightsModel model from the parameters.
      * @param $content_language string | NULL
      * @param $version string
      */
-    function __construct(ContentItemModel $val, $raw_scores = NULL, $consumption_preferences = NULL, $csv_headers = NULL, $accept_language = NULL, $accept = NULL, $content_language = NULL, $version = self::VERSION);
+    function __construct($val, $raw_scores = NULL, $consumption_preferences = NULL, $csv_headers = NULL, $accept_language = NULL, $accept = NULL, $content_language = NULL, $version = self::VERSION);
 ```
 | Parameter | Type | Description |
 | --------- | --------- |-------------|
-| val      | ContentItemModel |ContentItemModel used to construct the ContentItem |
+| val      | string | ContentItemModel | text to be analyzed or ContentItemModel used to construct the ContentItem |
 | raw_scores     | boolean |Indicates whether a raw score in addition to a normalized percentile is to be returned for each characteristic; raw scores are not compared with a sample population. By default (false),only normalized percentiles are returned. |
 | consumption_preferences | boolean | Indicates whether consumption preferences are to be returned with the results. By default (false), they are not.|
 | csv_headers   | boolean | Indicates whether column labels are to be returned with a CSV response. By default (false), they are not.Applies only when the Accept header is set to text/csv.|

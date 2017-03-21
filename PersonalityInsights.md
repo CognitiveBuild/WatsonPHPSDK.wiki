@@ -2,7 +2,7 @@
 namespace WatsonSDK\Services;
 ```
 
- The IBM Watson™ Personality Insights service enables applications to derive insights from social media, enterprise data, or other digital communications. The service uses linguistic analytics to infer individuals' intrinsic personality characteristics, including Big Five, Needs, and Values, from digital communications such as email, text messages, tweets, and forum posts.
+The IBM Watson™ Personality Insights service enables applications to derive insights from social media, enterprise data, or other digital communications. The service uses linguistic analytics to infer individuals' intrinsic personality characteristics, including Big Five, Needs, and Values, from digital communications such as email, text messages, tweets, and forum posts.
 
 The service can automatically infer, from potentially noisy social media, portraits of individuals that reflect their personality characteristics. The service can infer consumption preferences based on the results of its analysis and, for JSON content that is timestamped, can report temporal behavior.
 
@@ -28,7 +28,8 @@ public function getProfile(ProfileModel $model);
 ### Sample
 ```php
 $insights = new PersonalityInsights(WatsonCredential::initWithCredentials('your_username', 'your_password'));
-$model = new ProfileModel(new ContentItemModel('your content by insights'));
-$model->addContent(new ContentItemModel('your content by insights'));
+
+$model = new ProfileModel(new ContentItemModel('your content to be analyzed.'));
+$model->addContent(new ContentItemModel('more content to be analyzed.'));
 $result = $insights->getProfile($model);
 ```

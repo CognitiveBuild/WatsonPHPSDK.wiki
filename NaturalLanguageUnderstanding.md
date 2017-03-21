@@ -24,7 +24,7 @@ public function listModels();
 
 Delete a custom model
 ```php
-public function deleteModels($modelId);
+public function deleteModels($model_id);
 ```
 
 ### Sample

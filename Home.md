@@ -8,4 +8,9 @@
 
 - WatsonSDK\Services
   - [ToneAnalyzer](https://github.com/CognitiveBuild/WatsonPHPSDK/wiki/ToneAnalyzer)
-  - [ToneAnalyzerModel](https://github.com/CognitiveBuild/WatsonPHPSDK/wiki/ToneAnalyzerModel)
+  - [ToneAnalyzer\ToneModel](https://github.com/CognitiveBuild/WatsonPHPSDK/wiki/ToneModel)
+  - [PersonalityInsights](https://github.com/CognitiveBuild/WatsonPHPSDK/wiki/PersonalityInsights)
+  - [PersonalityInsights\ProfileModel](https://github.com/CognitiveBuild/WatsonPHPSDK/wiki/ProfileModel)
+  - [PersonalityInsights\ContentItemModel](https://github.com/CognitiveBuild/WatsonPHPSDK/wiki/ContentItemModel)
+  - [NaturalLanguageUnderstanding](https://github.com/CognitiveBuild/WatsonPHPSDK/wiki/NaturalLanguageUnderstanding)
+  - [NaturalLanguageUnderstanding\AnalyzeModel](https://github.com/CognitiveBuild/WatsonPHPSDK/wiki/AnalyzeModel)

@@ -12,25 +12,25 @@ Used to initialize a NaturalLanguageUnderstanding instance from the instance of 
 function __construct(WatsonCredential $credential);
 ```
 
-Perform the `analyze` of the given instance of `NaturalLanguageUnderstandingModel`.
+Perform the `analyze` of the given instance of `WatsonSDK\Services\NaturalLanguageUnderstanding\AnalyzeModel`.
 ```php
-public function Analyze(NaturalLanguageUnderstandingModel $model);
+public function analyze(AnalyzeModel $model);
 ```
 
 List available custom models
 ```php
-public function ListModels();
+public function listModels();
 ```
 
 Delete a custom model
 ```php
-public function DeleteModels($modelId);
+public function deleteModels($modelId);
 ```
 
 ### Sample
 ```php
 $nlu = new NaturalLanguageUnderstanding(WatsonCredential::initWithCredentials('your_username', 'your_password'));
 
-$model = new NaturalLanguageUnderstandingModel('Watson PHP SDK for IBM Watson Developer Cloud.', [ 'keywords' => [ 'limit' => 5 ] ]);
-$result = $nlu->Analyze($model);
+$model = new AnalyzeModel('Watson PHP SDK for IBM Watson Developer Cloud.', [ 'keywords' => [ 'limit' => 5 ] ]);
+$result = $nlu->analyze($model);
 ```

@@ -1,5 +1,5 @@
 ```php
-namespace WatsonSDK\Services;
+namespace WatsonSDK\Services\PersonalityInsights;
 ```
 
 The class of parameters to be sent to ContentItem of PersonalityInsightsModel.

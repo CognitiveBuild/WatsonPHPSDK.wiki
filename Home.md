@@ -12,5 +12,6 @@
   - [PersonalityInsights](https://github.com/CognitiveBuild/WatsonPHPSDK/wiki/PersonalityInsights)
   - [PersonalityInsights\ProfileModel](https://github.com/CognitiveBuild/WatsonPHPSDK/wiki/ProfileModel)
   - [PersonalityInsights\ContentItemModel](https://github.com/CognitiveBuild/WatsonPHPSDK/wiki/ContentItemModel)
+  - [NaturalLanguageClassifier](https://github.com/CognitiveBuild/WatsonPHPSDK/wiki/NaturalLanguageClassifier)
   - [NaturalLanguageUnderstanding](https://github.com/CognitiveBuild/WatsonPHPSDK/wiki/NaturalLanguageUnderstanding)
   - [NaturalLanguageUnderstanding\AnalyzeModel](https://github.com/CognitiveBuild/WatsonPHPSDK/wiki/AnalyzeModel)

@@ -8,7 +8,7 @@ The service can automatically infer, from potentially noisy social media, portra
 
 For information about the meaning of the models that the service uses to describe personality characteristics, see Personality models. For information about the meaning of the consumption preferences, see Consumption preferences. 
 
-> public class PersonalityInsights
+> class PersonalityInsights extends WatsonService
 
 Used to initialize a PersonalityInsights instance from the instance of WatsonCredential.
 
@@ -20,15 +20,15 @@ Generates a personality profile for the author of the input text. The service ac
 
 For detailed information about calling the service and the responses it can generate, including the meaning of the numeric results, see Input: Requesting a profile and Output: Understanding a profile.
 
-The parameters can be set in the given instance of `PersonalityInsightsModel`.
+The parameters can be set in the given instance of `WatsonSDK\Services\PersonalityInsights\ProfileModel`.
 ```php
-public function getProfile(PersonalityInsightsModel $model);
+public function getProfile(ProfileModel $model);
 ```
 
 ### Sample
 ```php
 $insights = new PersonalityInsights(WatsonCredential::initWithCredentials('your_username', 'your_password'));
-$model = new PersonalityInsightsModel(new ContentItemModel('your content by insights'));
+$model = new ProfileModel(new ContentItemModel('your content by insights'));
 $model->addContent(new ContentItemModel('your content by insights'));
 $result = $insights->getProfile($model);
 ```

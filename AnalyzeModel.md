@@ -1,12 +1,12 @@
 ```php
-namespace WatsonSDK\Services;
+namespace WatsonSDK\Services\NaturalLanguageUnderstanding;
 ```
 
 The class for parameters to be sent to Natural Language Understanding service.
 
-> class NaturalLanguageUnderstandingModel extends ServiceModel
+> class AnalyzeModel extends ServiceModel
 
-Used to initialize a NaturalLanguageUnderstandingModel model from the parameters.
+Used to initialize a AnalyzeModel model from the parameters.
 ```php
 /**
  * Constructor
